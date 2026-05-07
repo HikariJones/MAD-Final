@@ -1,0 +1,97 @@
+# ===================================
+# HANYA PUSH FLUTTER/DART (mobile_app/)
+# IGNORE SEMUA YANG LAIN
+# ===================================
+
+# Ignore everything at root
+/*
+
+# Except mobile_app folder and this .gitignore
+!mobile_app/
+!.gitignore
+
+# Backend - Ignore all Python
+backend/
+*.py
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database (using Supabase only)
+# *.sqlite
+# *.db
+
+# Uploads
+uploads/
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# Setup scripts (Python)
+setup.ps1
+setup_demo.py
+init_db.py
+create_user.py
+test_system.py
+run_backend.ps1
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# ML Models
+*.h5
+*.pt
+*.pkl
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+dist/
+*.egg-info/
+
+# Temporary
+temp/
+tmp/
+*.tmp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hackathon folder (if exists)
+hackathon/
